@@ -1,0 +1,13 @@
+name: Check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Test runner
+        run: echo "Runner is working!"
+        
